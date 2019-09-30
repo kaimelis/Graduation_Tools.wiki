@@ -1,1 +1,0 @@
-This is introduction to automatic build tool
