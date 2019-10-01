@@ -12,5 +12,12 @@ _How the setup can look and what is exposed for the users._
 
  ###  The tool works in Editor and Play mode!
 
+The sample scene can be found under Other->CubeSpawnTest->Scene->SampleScene
+![](https://github.com/kaimelis/Graduation_Tools/blob/master/Images/CubeTestScene.PNG)
 
+There are three options to make this generation different:
+* Fill All Grid
+* Fill Randomly Grid
+* Fill Grid with random colored cubes.
+### Keep in mind before filling a new grid always clean your Children!
 
