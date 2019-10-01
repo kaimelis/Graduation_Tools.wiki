@@ -23,4 +23,7 @@ The naming convention can be changed. All done in ProcessMaterial method.
 To change the parent folder just change the folder path that is defined in MaterialProcessor script when Material list is created. _Shown in a picture_
 ![](https://github.com/kaimelis/Graduation_Tools/blob/master/Images/MaterialTool/ModelFolder.PNG)
 
+# Assigning material to prefabs
+![](https://github.com/kaimelis/Graduation_Tools/blob/master/Images/MaterialTool/PrefabProcess.gif)
+
 ## Editor mode only!
