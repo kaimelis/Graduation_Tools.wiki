@@ -21,3 +21,5 @@ There are three options to make this generation different:
 * Fill Grid with random colored cubes.
 ### Keep in mind before filling a new grid always clean your Children!
 
+![](https://github.com/kaimelis/Graduation_Tools/blob/master/Images/cubePopulate.png)
+
