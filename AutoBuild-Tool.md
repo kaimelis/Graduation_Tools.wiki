@@ -6,8 +6,8 @@ Things like versioning, preparing project settings, source control are all handl
 
 ![](https://github.com/kaimelis/Graduation_Tools/blob/master/Images/AutomatedTool/commands.PNG)
 
-These are the commands that are exposed for the user. \n
-The platform can be changed to iOS or Android. \n
+These are the commands that are exposed for the user. /n
+The platform can be changed to iOS or Android. /n
 
 ## Development
 ![](https://github.com/kaimelis/Graduation_Tools/blob/master/Images/AutomatedTool/AutoBuild_terminal_dev.gif)
