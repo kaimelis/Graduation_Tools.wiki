@@ -1,3 +1,4 @@
+![](https://github.com/kaimelis/Graduation_Tools/blob/master/Images/Other/SpriteSheetFill.gif)
 
 ## What does it do?
 
