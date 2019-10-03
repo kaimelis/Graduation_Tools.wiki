@@ -6,18 +6,18 @@ Things like versioning, preparing project settings, source control are all handl
 
 ![](https://github.com/kaimelis/Graduation_Tools/blob/master/Images/AutomatedTool/commands.PNG)
 
-These are the commands that are exposed for the user. /n
-The platform can be changed to iOS or Android. /n
+These are the commands that are exposed for the user.
+The platform can be changed to iOS or Android.
 
 ## Development
 ![](https://github.com/kaimelis/Graduation_Tools/blob/master/Images/AutomatedTool/AutoBuild_terminal_dev.gif)
 
 ### How it works?
 
-`tbs build unity dev` \n
-With this command the development build starts. \n
-This build is for development where source control,versioning is not handled.\n
-It's main purpose is **TESTING**.\n
+`tbs build unity dev` 
+With this command the development build starts. 
+This build is for development where source control,versioning is not handled.
+It's main purpose is **TESTING**.
 
 ## Production
 ![](https://github.com/kaimelis/Graduation_Tools/blob/master/Images/AutomatedTool/AutoBuild_terminal_prod.gif)
